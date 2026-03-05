@@ -1,0 +1,25 @@
+Meeting: Customer Portal Requirements Gathering
+Date: March 4, 2026
+Attendees: Vasanthakumari (BA), Rajesh (Product Owner), Priya (Tech Lead)
+
+Rajesh: We need a customer self-service portal on Salesforce where customers can log in and view their account details, open support cases, and track case status.
+
+Vasanthakumari: So the main objects would be Account, Contact, and Case?
+
+Priya: Yes, and we need a custom object for the portal activity log to track what customers do.
+
+Rajesh: Customers must be able to reset their password themselves. That is a must-have. Also they should be able to update their contact information like phone and email.
+
+Vasanthakumari: What about case attachments — can customers upload documents?
+
+Rajesh: Yes, that is important. They should upload PDFs and images up to 10MB. Should have priority.
+
+Priya: For security, all portal sessions must timeout after 30 minutes of inactivity. We also need field-level security so customers only see their own cases.
+
+Rajesh: We are not doing payment integration in this phase. That is out of scope for now.
+
+Vasanthakumari: What is the go-live timeline?
+
+Rajesh: We need this live within 3 months. Budget is fixed at 50,000.
+
+Priya: We should also ensure the portal loads within 3 seconds. Performance is critical.
